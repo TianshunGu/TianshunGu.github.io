@@ -41,7 +41,7 @@ Session: Human Behaviour, Health Geography, and Spatial Modelling
 Oct 2024  
 Session: Natural Resources and Urban Agglomeration Development in the Middle Reaches of the Yangtze River
 
-**Spring Annual Meeting of the Geographical Society of China**, Wuhan, China  
+**Spring Annual Meeting of the Geographical Society of China**, Zhengzhou, China  
 Apr 2024  
 Session: Resilient Cities and Spatial Governance toward High-Quality Development
 
