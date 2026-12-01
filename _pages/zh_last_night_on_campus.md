@@ -23,6 +23,7 @@ news_image: /assets/news/campus-farewell-waterfront.jpg
 好在……
 
 <div class="news-photos">
+  <img src="{{ '/assets/news/campus-farewell-train.jpg' | relative_url }}" alt="天顺站在列车旁的站台上" loading="lazy">
   <img src="{{ '/assets/news/campus-farewell-sunset.jpg' | relative_url }}" alt="日落时，天顺拿着相机站在水边" loading="lazy">
   <img src="{{ '/assets/news/campus-farewell-waterfront.jpg' | relative_url }}" alt="天顺面向水面张开双臂" loading="lazy">
 </div>
