@@ -6,8 +6,8 @@ lang: zh
 translation_url: /moments/milestones/
 section: moments
 news_entry: true
-news_date: "2025-11"
-news_date_label: 2024–2025 年
+news_date: "2025-12"
+news_date_label: 2025 年 12 月
 news_summary: 四张照片，记录了成长路上几个想好好留住的时刻。
 news_image: /assets/moments/milestones/cug-podium.jpg
 ---

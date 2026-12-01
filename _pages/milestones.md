@@ -6,8 +6,8 @@ lang: en
 translation_url: /zh/moments/milestones/
 section: moments
 news_entry: true
-news_date: "2025-11"
-news_date_label: 2024–2025
+news_date: "2025-12"
+news_date_label: December 2025
 news_summary: Four photographs of moments that helped shape who I am.
 news_image: /assets/moments/milestones/cug-podium.jpg
 ---
