@@ -16,4 +16,4 @@ news_image: /assets/moments/basketball/team.jpg
 
 如今再翻看这些照片，依然能感受到当时的快乐。想把这些珍贵的记忆好好留住，记住那些一起流过的汗、赢球后的喜悦，还有那段无忧无虑的校园篮球时光。
 
-{% include basketball-gallery.liquid %}
+{% include moment-gallery.liquid photos=site.data.basketball_photos folder="/assets/moments/basketball/" %}

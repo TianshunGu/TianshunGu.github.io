@@ -255,17 +255,20 @@ img {
 .news-card p:last-child {
   margin-bottom: 0;
 }
-.basketball-gallery {
+.moments .news-grid,
+.moment-gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
   gap: 16px;
+}
+.moments .news-card {
+  margin-bottom: 0;
+}
+.moment-gallery {
   margin: 24px 0;
 }
-.basketball-gallery a:first-child,
-.basketball-gallery a:last-child {
-  grid-column: 1 / -1;
-}
-.basketball-gallery img {
+.moment-gallery img {
   display: block;
   width: 100%;
 }

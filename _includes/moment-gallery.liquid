@@ -1,6 +1,6 @@
-<div class="basketball-gallery">
-  {% for photo in site.data.basketball_photos %}
-    {% assign url = photo.file | prepend: '/assets/moments/basketball/' | relative_url %}
+<div class="moment-gallery">
+  {% for photo in include.photos %}
+    {% assign url = photo.file | prepend: include.folder | relative_url %}
     <a href="{{ url }}">
       <img src="{{ url }}" alt="{{ photo[page.lang] | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy">
     </a>

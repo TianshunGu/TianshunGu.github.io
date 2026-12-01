@@ -16,4 +16,4 @@ I really miss playing basketball with my friends at Henan University whenever we
 
 Looking through these photos, I can still feel how happy we were. I want to remember the sweat we put into practice, the joy after a win, and how good it felt back then simply to be on the court together.
 
-{% include basketball-gallery.liquid %}
+{% include moment-gallery.liquid photos=site.data.basketball_photos folder="/assets/moments/basketball/" %}

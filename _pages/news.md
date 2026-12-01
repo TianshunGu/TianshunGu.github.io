@@ -16,7 +16,7 @@ news_date_label: "November 2026"
 
 - **EGU 2027 HS7.10 Call for Abstracts**
 
-  Thanks to Yuanhao Zhang (University of Oxford) for bringing us together. I’m glad to co-convene session HS7.10 with him, Long Yang (Nanjing University), Xinxin Sui (Colorado School of Mines), and Liangyi Wang (Hong Kong Baptist University).
+  Thanks to Yuanhao Zhang (University of Oxford) for bringing us together. I’m glad to co-convene session HS7.10 with him, Long Yang (Nanjing University), Xinxin Sui ([ASP](https://edec.ucar.edu/advanced-study-program/postdoctoral-fellowship-program) Postdoctoral Fellow at the National Center for Atmospheric Research, NCAR), and Liangyi Wang (Hong Kong Baptist University).
 
   We welcome abstracts on using machine learning to understand urban extreme precipitation and other hydrometeorological extremes. Nadav Peleg (University of Lausanne) is our invited speaker. I look forward to seeing you in Vienna, Austria, on 4–9 April 2027.
 
@@ -38,6 +38,8 @@ news_date_label: "November 2026"
 
 ## July 2026
 
+- On 18 July, I spoke at City+Talk Episode 47 about how extreme rainfall differs between urban and rural areas and what that means for urban flood warnings. [Read the WeChat announcement in Chinese](https://mp.weixin.qq.com/s/vEkOr72tX0iG4-JP3g8EOw) [View City+Talk poster]({{ '/assets/news/city-plus-talk-2026.jpg' | relative_url }})
+
 - Our _Cities_ paper on the spatial differences in urban resilience was named an ESI Hot Paper (top 0.1%) and an ESI Highly Cited Paper (top 1%).
 
 ## December 2025
@@ -54,7 +56,7 @@ news_date_label: "November 2026"
 
 ## October 2025
 
-- I received the Outstanding Presenter Award in the doctoral student category at The Innovation Conference 2025. [View award certificate]({{ '/assets/news/outstanding-presenter-2025.jpg' | relative_url }})
+- I received the Outstanding Presenter Award in the doctoral student category at The Innovation Conference 2025. [View award certificate]({{ '/assets/news/outstanding-presenter-2025.jpg' | relative_url }}) [View award ceremony photo]({{ '/assets/news/outstanding-presenter-2025-group.jpg' | relative_url }})
 
 ## June 2024
 
