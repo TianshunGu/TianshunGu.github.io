@@ -5,7 +5,7 @@ permalink: /zh/news/
 lang: zh
 translation_url: /news/
 section: news
-news_headline: "获博士研究生国家奖学金"
+news_headline: "EGU 2027 HS7.10 专题征稿"
 news_date: "2026-11"
 news_date_label: "2026 年 11 月"
 ---
@@ -13,6 +13,14 @@ news_date_label: "2026 年 11 月"
 {% include academic-news-cards.liquid %}
 
 ## 2026 年 11 月
+
+**EGU 2027 HS7.10 专题征稿**
+
+感谢牛津大学原浩的组织和邀请。很高兴与他和南京大学杨龙教授、科罗拉多矿业学院睢鑫昕博士、香港浸会大学王靓怡博士一起组织 HS7.10 专题。
+
+专题聚焦机器学习在城市极端降水及其他水文气象极端事件研究中的应用，邀请了瑞士洛桑大学 Nadav Peleg 教授作特邀报告。欢迎投稿，期待 2027 年 4 月 4–9 日在奥地利维也纳相见！
+
+摘要投稿截止时间为 **2027 年 1 月 12 日 20:00（北京时间）**。[专题详情及投稿](https://meetingorganizer.copernicus.org/EGU27/session/60488)
 
 我获得了博士研究生国家奖学金。这份荣誉来之不易，对我意义非凡。今后我会继续努力。
 

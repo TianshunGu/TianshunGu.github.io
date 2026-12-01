@@ -5,7 +5,7 @@ permalink: /news/
 lang: en
 translation_url: /zh/news/
 section: news
-news_headline: "National Scholarship for Doctoral Students"
+news_headline: "EGU 2027 HS7.10 Call for Abstracts"
 news_date: "2026-11"
 news_date_label: "November 2026"
 ---
@@ -13,6 +13,14 @@ news_date_label: "November 2026"
 {% include academic-news-cards.liquid %}
 
 ## November 2026
+
+**EGU 2027 HS7.10 Call for Abstracts**
+
+Thanks to Yuanhao Zhang (University of Oxford) for bringing us together. I’m glad to co-convene session HS7.10 with him, Long Yang (Nanjing University), Xinxin Sui (Colorado School of Mines), and Liangyi Wang (Hong Kong Baptist University).
+
+We welcome abstracts on using machine learning to understand urban extreme precipitation and other hydrometeorological extremes. Nadav Peleg (University of Lausanne) is our invited speaker. I look forward to seeing you in Vienna, Austria, on 4–9 April 2027.
+
+Abstracts are due **12 January 2027 at 13:00 CET (20:00 Beijing time)**. [Session details and abstract submission](https://meetingorganizer.copernicus.org/EGU27/session/60488)
 
 I received the National Scholarship for Doctoral Students. It took a lot of work to get here, and this award means a great deal to me. I’ll keep working hard.
 
