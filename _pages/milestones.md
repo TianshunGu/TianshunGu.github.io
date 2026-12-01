@@ -1,6 +1,6 @@
 ---
 layout: academic
-title: Four Photos I Want to Keep
+title: Looking Back and Remembering What Matters
 permalink: /moments/milestones/
 lang: en
 translation_url: /zh/moments/milestones/

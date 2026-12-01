@@ -266,6 +266,7 @@ img {
   margin-bottom: 0;
 }
 .moment-gallery {
+  grid-template-columns: minmax(0, 1fr);
   margin: 24px 0;
 }
 .moment-gallery img {

@@ -1,6 +1,6 @@
 ---
 layout: academic
-title: 想留住的四张照片
+title: 记录成长，也提醒自己
 permalink: /zh/moments/milestones/
 lang: zh
 translation_url: /moments/milestones/
