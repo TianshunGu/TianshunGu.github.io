@@ -274,14 +274,15 @@ img {
   width: 100%;
 }
 .news-photos {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  display: flex;
+  justify-content: center;
   gap: 16px;
   margin: 24px 0;
 }
 .news-photos img {
   display: block;
-  width: 100%;
+  width: calc((100% - 16px) / 2);
+  max-width: 300px;
   aspect-ratio: 2 / 3;
   object-fit: cover;
 }

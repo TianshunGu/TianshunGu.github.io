@@ -23,7 +23,6 @@ I was glad I finally got to see what it was like to sleep in while Jiaojiao went
 I was glad…
 
 <div class="news-photos">
-  <img src="{{ '/assets/news/campus-farewell-train.jpg' | relative_url }}" alt="Tianshun beside a train on a station platform" loading="lazy">
   <img src="{{ '/assets/news/campus-farewell-sunset.jpg' | relative_url }}" alt="Tianshun holding a camera by the water at sunset" loading="lazy">
   <img src="{{ '/assets/news/campus-farewell-waterfront.jpg' | relative_url }}" alt="Tianshun facing the water with his arms outstretched" loading="lazy">
 </div>
