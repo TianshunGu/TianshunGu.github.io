@@ -54,20 +54,8 @@ news_date_label: "2026 年 11 月"
 
 ## 2025 年 10 月
 
-- 我获得了 The Innovation Conference 2025 博士研究生组优秀报告奖。
-
-  <details>
-    <summary>查看获奖证书</summary>
-    <a href="{{ '/assets/news/outstanding-presenter-2025.jpg' | relative_url }}"><img src="{{ '/assets/news/outstanding-presenter-2025.jpg' | relative_url }}" alt="The Innovation Conference 2025 优秀报告奖证书" width="360" height="480" loading="lazy"></a>
-  </details>
+- 我获得了 The Innovation Conference 2025 博士研究生组优秀报告奖。 [查看获奖证书]({{ '/assets/news/outstanding-presenter-2025.jpg' | relative_url }})
 
 ## 2024 年 6 月
 
-- 6 月 9 日，我在 GISChat 茶话会第 8 期分享了土地利用情景模拟下的城市洪灾风险差异。
-
-  [查看微信推文](https://mp.weixin.qq.com/s/yXWdgSEImEqtuUzttcEoYQ)
-
-  <details>
-    <summary>查看 GISChat 海报</summary>
-    <a href="{{ '/assets/news/gischat-2024.jpg' | relative_url }}"><img src="{{ '/assets/news/gischat-2024.jpg' | relative_url }}" alt="GISChat 茶话会第 8 期海报" width="300" height="851" loading="lazy"></a>
-  </details>
+- 6 月 9 日，我在 GISChat 茶话会第 8 期分享了土地利用情景模拟下的城市洪灾风险差异。 [查看微信推文](https://mp.weixin.qq.com/s/yXWdgSEImEqtuUzttcEoYQ) [查看 GISChat 海报]({{ '/assets/news/gischat-2024.jpg' | relative_url }})

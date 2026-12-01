@@ -54,20 +54,8 @@ news_date_label: "November 2026"
 
 ## October 2025
 
-- I received the Outstanding Presenter Award in the doctoral student category at The Innovation Conference 2025.
-
-  <details>
-    <summary>View award certificate</summary>
-    <a href="{{ '/assets/news/outstanding-presenter-2025.jpg' | relative_url }}"><img src="{{ '/assets/news/outstanding-presenter-2025.jpg' | relative_url }}" alt="Outstanding Presenter certificate from The Innovation Conference on Geoscience 2025" width="360" height="480" loading="lazy"></a>
-  </details>
+- I received the Outstanding Presenter Award in the doctoral student category at The Innovation Conference 2025. [View award certificate]({{ '/assets/news/outstanding-presenter-2025.jpg' | relative_url }})
 
 ## June 2024
 
-- On 9 June, I presented my research on how urban flood risk varies across simulated land-use scenarios at GISChat Episode 8.
-
-  [Read the WeChat announcement in Chinese](https://mp.weixin.qq.com/s/yXWdgSEImEqtuUzttcEoYQ)
-
-  <details>
-    <summary>View GISChat poster</summary>
-    <a href="{{ '/assets/news/gischat-2024.jpg' | relative_url }}"><img src="{{ '/assets/news/gischat-2024.jpg' | relative_url }}" alt="Poster for GISChat Episode 8" width="300" height="851" loading="lazy"></a>
-  </details>
+- On 9 June, I presented my research on how urban flood risk varies across simulated land-use scenarios at GISChat Episode 8. [Read the WeChat announcement in Chinese](https://mp.weixin.qq.com/s/yXWdgSEImEqtuUzttcEoYQ) [View GISChat poster]({{ '/assets/news/gischat-2024.jpg' | relative_url }})
