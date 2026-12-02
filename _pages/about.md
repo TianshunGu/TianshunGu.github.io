@@ -26,9 +26,9 @@ section: home
 
 ## Education
 
-- **Visiting Ph.D. Student**, Max Planck Institute of Geoanthropology, Oct 2026–present
-- **Ph.D. candidate in Hydroclimatology**, China University of Geosciences, 2024–present
-- **M.S. in Geography**, Henan University, 2024
+- **Visiting Ph.D. Student**, Max Planck Institute of Geoanthropology, Oct 2025–present
+- **Ph.D. candidate in Hydroclimatology**, China University of Geosciences, Sep 2024–present
+- **M.S. in Geography**, Henan University, Sep 2021–Jun 2024
 
 ---
 
