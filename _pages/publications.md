@@ -1,10 +1,15 @@
 ---
 layout: academic
-title: Publications
+title: Selected Publications
 permalink: /publications/
 lang: en
 translation_url: /zh/publications/
 section: publications
 ---
 
-This page is brief, much like some of the rainstorms I study. A few minutes of rain can keep me busy for a surprisingly long time. You’ll find a selection of my work on the [Research page](/research/).
+{% bibliography --template academic-citation --query @*[publications_page=true] %}
+
+---
+
+- [Google Scholar](https://scholar.google.com/citations?user=_F0Jv-kAAAAJ&hl=en)
+- [ResearchGate](https://www.researchgate.net/profile/Tianshun-Gu)
