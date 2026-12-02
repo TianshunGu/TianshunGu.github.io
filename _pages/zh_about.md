@@ -8,7 +8,7 @@ section: home
 ---
 
 <div class="intro">
-  <img class="portrait" src="{{ '/assets/img/tianshun-gu-bamboo-portrait.png' | relative_url }}" width="250" height="250" alt="谷天顺">
+  <img class="portrait" src="{{ '/assets/img/tianshun-gu-bamboo-square.jpg' | relative_url }}" width="250" height="250" alt="谷天顺">
   <div>
     <p class="intro-name"><strong>谷天顺 · 水文气候学博士研究生</strong></p>
     <p>我在中国地质大学攻读博士学位，关注城市化如何改变降水，这些变化如何影响洪涝与干旱风险，以及它们对建设气候韧性城市意味着什么。</p>
