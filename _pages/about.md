@@ -8,7 +8,7 @@ section: home
 ---
 
 <div class="intro">
-  <img class="portrait" src="{{ '/assets/img/tianshun-gu-portrait.jpg' | relative_url }}" width="250" height="250" alt="Tianshun Gu">
+  <img class="portrait" src="{{ '/assets/img/tianshun-gu-bamboo-portrait.png' | relative_url }}" width="250" height="250" alt="Tianshun Gu">
   <div>
     <p class="intro-name"><strong>Tianshun Gu · PhD Candidate in Hydroclimatology</strong></p>
     <p>I am a PhD candidate at China University of Geosciences. I study how urbanization reshapes precipitation, how these changes affect flood and drought risks, and what they mean for building climate-resilient cities.</p>
