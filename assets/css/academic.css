@@ -129,7 +129,6 @@ img {
   flex-wrap: wrap;
   gap: 6px 18px;
   padding: 16px 0;
-  border-top: 1px solid var(--line);
   background: var(--page-background);
   color: #6c757a;
   font-size: 12px;
