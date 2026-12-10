@@ -2,6 +2,14 @@
 ---
 {% assign citation = reference %}
 {% case entry.key %}
+  {% when 'gu2026variability' %}
+    {% assign citation = citation
+      | replace: 'Gu, X.', 'Gu, X.*'
+      | replace: 'Cao, Q.', 'Cao, Q.*'
+      | replace: '<i>Npj Urban Sustainability</i>', '<i>npj Urban Sustainability</i>'
+    %}
+  {% when 'gu2026steeper' %}
+    {% assign citation = citation | replace: 'Gu, X.', 'Gu, X.*' %}
   {% when 'zhao2025unveiling' %}
     {% assign citation = citation | replace: 'Gu, T.', 'Gu, T.*' | replace: 'Fang, D.', 'Fang, D.*' %}
   {% when 'zhao2023urban' %}
