@@ -79,7 +79,7 @@ img {
   padding: 4px 8px;
 }
 .content,
-.site-footer-inner {
+.site-footer {
   width: min(calc(100% - 48px), 832px);
   margin-inline: auto;
 }
@@ -119,8 +119,6 @@ img {
 }
 .site-footer {
   background: #f8f8f6;
-}
-.site-footer-inner {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -342,7 +340,7 @@ img {
     top: 8px;
   }
   .content,
-  .site-footer-inner {
+  .site-footer {
     width: calc(100% - 40px);
   }
   .content {

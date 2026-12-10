@@ -105,17 +105,15 @@
       {{ content }}
     </main>
     <footer class="site-footer">
-      <div class="site-footer-inner">
-        <span
-          >© 2026 {% if zh %}谷天顺{% else %}{{ site.title | escape }}{% endif -%}
-        </span>
-        <span>
-          {% if zh %}最后更新{% else %}Last updated{% endif %} ·
-          <time datetime="2026-12">
-            {%- if zh %}2026 年 12 月{% else %}December 2026{% endif -%}
-          </time>
-        </span>
-      </div>
+      <span
+        >© 2026 {% if zh %}谷天顺{% else %}{{ site.title | escape }}{% endif -%}
+      </span>
+      <span>
+        {% if zh %}最后更新{% else %}Last updated{% endif %} ·
+        <time datetime="2026-12">
+          {%- if zh %}2026 年 12 月{% else %}December 2026{% endif -%}
+        </time>
+      </span>
     </footer>
   </body>
 </html>
