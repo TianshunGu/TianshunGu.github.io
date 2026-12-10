@@ -78,10 +78,13 @@ img {
   font-size: 14px;
   padding: 4px 8px;
 }
-.content {
+.content,
+.site-footer-inner {
   width: min(calc(100% - 48px), 832px);
   margin-inline: auto;
-  padding: 32px 0 56px;
+}
+.content {
+  padding: 32px 0;
   font-size: 16px;
   overflow-wrap: anywhere;
 }
@@ -114,18 +117,15 @@ img {
 .content li + li {
   margin-top: 12px;
 }
-.home-footer {
+.site-footer {
   background: #f8f8f6;
-  color: var(--ink);
-  font-size: 12px;
 }
-.home-footer-inner {
+.site-footer-inner {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 6px 18px;
-  width: min(calc(100% - 48px), 832px);
-  margin-inline: auto;
+  border-top: 1px solid var(--line);
   padding: 16px 0;
 }
 .intro {
@@ -341,8 +341,11 @@ img {
     right: 12px;
     top: 8px;
   }
-  .content {
+  .content,
+  .site-footer-inner {
     width: calc(100% - 40px);
+  }
+  .content {
     padding-top: 24px;
     font-size: 16px;
   }
