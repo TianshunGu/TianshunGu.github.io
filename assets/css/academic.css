@@ -5,7 +5,7 @@
   --link: #1e6bb8;
   --line: #e9ebec;
   --page-background: #fff;
-  --footer-clearance: calc(5rem + env(safe-area-inset-bottom, 0px));
+  --footer-clearance: 5rem;
   scroll-padding-bottom: var(--footer-clearance);
 }
 
@@ -128,7 +128,7 @@ img {
   display: flex;
   flex-wrap: wrap;
   gap: 6px 18px;
-  padding: 16px 0 calc(16px + env(safe-area-inset-bottom, 0px));
+  padding: 16px 0;
   border-top: 1px solid var(--line);
   background: var(--page-background);
   color: #6c757a;
