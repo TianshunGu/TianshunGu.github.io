@@ -4,8 +4,12 @@
 {% case entry.key %}
   {% when 'gu2026variability' %}
     {% assign citation = citation | replace: '<i>Npj Urban Sustainability</i>', '<i>npj Urban Sustainability</i>' %}
+  {% when 'zhao2025unveiling' %}
+    {% assign citation = citation | replace: 'Gu, T.', 'Gu, T.*' | replace: 'Fang, D.', 'Fang, D.*' %}
   {% when 'zhao2023urban' %}
-    {% assign citation = citation | replace: '<i>IScience</i>', '<i>iScience</i>' %}
+    {% assign citation = citation | replace: 'Gu, T.', 'Gu, T.*' | replace: '<i>IScience</i>', '<i>iScience</i>' %}
+  {% when 'zhao2022locational' %}
+    {% assign citation = citation | replace: 'Gu, T.', 'Gu, T.*' %}
 {% endcase %}
 {% if entry.doi %}
   {% assign doi_url = entry.doi | prepend: 'https://doi.org/' | escape %}
