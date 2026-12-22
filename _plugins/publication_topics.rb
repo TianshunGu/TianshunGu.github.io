@@ -1,9 +1,9 @@
 require "nokogiri"
 
 PUBLICATION_TOPICS = {
-  "hydroclimate" => ["Urban Hydroclimatology and Climate Extremes", "城市水文气候与极端事件"],
-  "resilience" => ["Urban Resilience and Flood Risk", "城市韧性与洪涝风险"],
-  "environment" => ["Urban Environments, Mobility and Well-Being", "城市环境、交通与居民福祉"]
+  "hydroclimate" => ["Urban Hydroclimate and Hydrometeorological Extremes", "城市水文气候与极端水文气象事件"],
+  "resilience" => ["Urban Flood Risk and Social Resilience", "城市洪涝风险与社会韧性"],
+  "environment" => ["Urban Spatial Structure, Mobility and Well-Being", "城市空间结构、出行与居民福祉"]
 }.freeze
 
 Jekyll::Hooks.register :site, :post_render do |site|
