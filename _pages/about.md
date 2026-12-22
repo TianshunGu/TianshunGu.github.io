@@ -38,7 +38,7 @@ Urbanization changes the land surface and the way it exchanges heat and moisture
 
 My research connects these hydroclimate questions with how cities prepare for and respond to water-related hazards. In my [published work]({{ '/research/' | relative_url }}), I examine differences in extreme rainfall between urban and rural areas and explore why some neighborhoods are better equipped than others to cope with heavy rain. These perspectives bring the physical processes that shape hazards together with the local conditions that shape resilience.
 
-I run _Urban Geography Illumination_ (城市地理之光), a WeChat Official Account for sharing and discussing research on climate resilience, smart cities, and social equity.
+I run _Urban Geography Illumination_ ([城市地理之光](https://mp.weixin.qq.com/s/lu91eMhUumO9SVRzQ-7EaQ)), a WeChat Official Account for sharing and discussing research on climate resilience, smart cities, and social equity.
 
 ---
 
