@@ -32,7 +32,7 @@ section: home
 
 ---
 
-## Experience
+## Research Interests
 
 Urbanization changes the land surface and the way it exchanges heat and moisture with the atmosphere. As the climate warms, understanding how those local changes interact with regional climate can help explain why rainfall responds differently across cities. A shift in when, where, or how rain falls can affect both the risk of flooding and the reliability of water supplies during dry periods.
 
