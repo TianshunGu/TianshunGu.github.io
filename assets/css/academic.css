@@ -290,8 +290,7 @@ img {
 }
 .news ul,
 .home ul {
-  --list-indent: 1.35em;
-  padding-inline-start: var(--list-indent);
+  padding-inline-start: 1.35em;
   margin-block: 0;
 }
 .news li::marker,
@@ -303,7 +302,8 @@ img {
   margin: 24px 0;
 }
 .news li a:has(> img) {
-  margin-inline-start: calc(-1 * var(--list-indent));
+  /* Offset the list padding so the poster spans the main column. */
+  margin-inline-start: -1.35em;
 }
 .news a > img {
   display: block;
