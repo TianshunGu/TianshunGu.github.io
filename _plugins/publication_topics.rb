@@ -2,7 +2,7 @@ require "nokogiri"
 
 PUBLICATION_TOPICS = {
   "hydroclimate" => ["Urban Hydroclimate and Hydrometeorological Extremes", "城市水文气候与极端水文气象事件"],
-  "resilience" => ["Urban Flood Risk and Social Resilience", "城市洪涝风险与社会韧性"],
+  "resilience" => ["Urban Flood Risk and Climate Resilience", "城市洪涝风险与社会韧性"],
   "environment" => ["Urban Spatial Structure, Mobility and Well-Being", "城市空间结构、出行与居民福祉"]
 }.freeze
 
