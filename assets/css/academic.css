@@ -305,10 +305,6 @@ img {
   display: block;
   margin: 24px 0;
 }
-.news li a:has(> img) {
-  /* Offset the list padding so the poster spans the main column. */
-  margin-inline-start: -1.35em;
-}
 .news a > img {
   display: block;
   width: 100%;
