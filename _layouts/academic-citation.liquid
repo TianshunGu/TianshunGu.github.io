@@ -20,7 +20,7 @@
     {% assign citation = citation | append: ' ' | append: doi_link %}
   {% endif %}
 {% endif %}
-<span id="paper-{{ entry.key | escape }}">
+<span id="paper-{{ entry.key | escape }}" data-topic="{{ entry.topic | escape }}" data-year="{{ entry.year | escape }}">
   {{- citation | replace: 'Gu, T.', '<strong>Gu, T.</strong>' | replace: '谷天顺', '<strong>谷天顺</strong>' -}}
 </span>
 {% if entry.award_name %}
